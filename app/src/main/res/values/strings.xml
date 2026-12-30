@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">원탭 캐시 정리</string>
+    <string name="app_subtitle">광고 없이, 앱 캐시만 한 번에 비워요. 앱 데이터는 건드리지 않아요.</string>
+
+    <!-- 권한 상태 카드 -->
+    <string name="perm_usage_title">사용정보 접근 허용</string>
+    <string name="perm_usage_desc">앱별 캐시 크기를 읽으려면 필요해요</string>
+    <string name="perm_accessibility_title">접근성 서비스</string>
+    <string name="perm_accessibility_desc">‘캐시 삭제’ 버튼을 대신 누르려면 필요해요</string>
+    <string name="status_allowed">허용됨</string>
+    <string name="status_needed">필요</string>
+    <string name="status_on">켜짐</string>
+    <string name="status_off">꺼짐</string>
+
+    <!-- 총 확보 가능 캐시 -->
+    <string name="total_label">총 확보 가능 캐시</string>
+    <string name="total_sub">선택 %1$d개 · 목록 %2$d개 앱</string>
+    <string name="btn_rescan">다시 스캔</string>
+    <string name="scanning_start">스캔 중…</string>
+    <string name="scan_progress">스캔 중… %1$d / %2$d</string>
+    <string name="total_zero">0 B</string>
+
+    <!-- 필터 -->
+    <string name="filter_hide_system">시스템 앱 숨기기</string>
+    <string name="filter_min_1mb">1MB 이상만 보기</string>
+    <string name="btn_select_all">전체 선택</string>
+    <string name="btn_deselect_all">선택 해제</string>
+
+    <!-- 정리 진행 / 결과 -->
+    <string name="running_title">정리 중… %1$d / %2$d</string>
+    <string name="running_detail">현재: %1$s</string>
+    <string name="running_detail_wait">다음 앱 여는 중…</string>
+    <string name="btn_stop">중지</string>
+    <string name="btn_close_result">확인</string>
+    <string name="result_title_scanning">정리 완료: %1$d개 앱 · 다시 스캔 중...</string>
+    <string name="result_title_stopped_scanning">정리 중단됨: %1$d개 앱 정리 · 다시 스캔 중...</string>
+    <string name="result_title_done">정리 완료: %1$d개 앱 · %2$s 확보</string>
+    <string name="result_title_stopped">정리 중단됨: %1$d개 앱 정리 · %2$s 확보</string>
+    <string name="result_detail_scanning">캐시 용량을 다시 확인하는 중이에요.</string>
+    <string name="result_detail_part_cleared">정리됨 %1$d개</string>
+    <string name="result_detail_part_empty">이미 비어 있음 %1$d개</string>
+    <string name="result_detail_part_skipped">건너뜀 %1$d개</string>
+    <string name="result_detail_hint">캐시된 데이터만 지워졌어요. 로그인·설정·사진 같은 앱 데이터는 그대로예요.</string>
+
+    <!-- 하단 버튼 -->
+    <string name="btn_clean">원탭 캐시 삭제 · %1$d개 앱 (%2$s)</string>
+    <string name="btn_clean_running">정리 중…</string>
+    <string name="btn_clean_scanning">스캔 중…</string>
+    <string name="btn_clean_empty">정리할 앱을 선택하세요</string>
+
+    <!-- 빈 목록 안내 -->
+    <string name="empty_need_usage">사용정보 접근을 허용하면\n앱별 캐시를 스캔할 수 있어요.</string>
+    <string name="empty_scanning">캐시를 계산하는 중…</string>
+    <string name="empty_idle">아직 스캔하지 않았어요.</string>
+    <string name="empty_filtered">필터에 맞는 앱이 없어요.</string>
+    <string name="empty_no_cache">캐시가 있는 앱이 없어요.</string>
+
+    <!-- 토스트 -->
+    <string name="toast_nothing_selected">정리할 앱을 선택하세요.</string>
+    <string name="toast_scanning">스캔이 끝난 뒤에 다시 시도해 주세요.</string>
+    <string name="toast_settings_unavailable">설정 화면을 열 수 없습니다.</string>
+
+    <!-- 대화상자 -->
+    <string name="dialog_usage_title">‘사용정보 접근’ 권한이 필요합니다</string>
+    <string name="dialog_usage_message">설정 → 사용정보 접근 → ‘원탭 캐시 정리’를 허용해 주세요.\n앱별 캐시 크기를 읽는 데만 사용해요.</string>
+    <string name="dialog_accessibility_title">접근성 서비스가 꺼져 있습니다</string>
+    <string name="dialog_accessibility_message">‘캐시 삭제’ 버튼을 대신 누르려면 접근성 서비스를 켜야 합니다.\n\n설정 → 접근성 → ‘원탭 캐시 정리’를 켜 주세요.\n이 앱은 ‘캐시 삭제’ 버튼만 누르며, 앱 데이터 삭제 버튼은 절대 누르지 않아요.</string>
+    <string name="btn_open_settings">설정 열기</string>
+    <string name="btn_cancel">취소</string>
+
+    <!-- 접근성 서비스 설명 -->
+    <string name="accessibility_service_label">원탭 캐시 정리</string>
+    <string name="accessibility_service_description">앱 정보의 ‘저장공간’ 화면에서 ‘캐시 삭제’ 버튼만 자동으로 누르기 위해 접근성 서비스를 사용합니다. ‘데이터 삭제·저장공간 삭제’ 같은 버튼은 절대 누르지 않으며, 캐시 정리 작업이 진행 중일 때만 설정 화면을 읽습니다.</string>
+</resources>

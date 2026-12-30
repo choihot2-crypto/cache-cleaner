@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 큰 반짝임 (4각 별) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 C56.4,42.6 65.4,51.6 82,54 C65.4,56.4 56.4,65.4 54,82 C51.6,65.4 42.6,56.4 26,54 C42.6,51.6 51.6,42.6 54,26 Z" />
+
+    <!-- 작은 반짝임 (파란 점) -->
+    <path
+        android:fillColor="#6EA8FF"
+        android:pathData="M70,61 C70.9,67.1 72.9,69.1 79,70 C72.9,70.9 70.9,72.9 70,79 C69.1,72.9 67.1,70.9 61,70 C67.1,69.1 69.1,67.1 70,61 Z" />
+</vector>
